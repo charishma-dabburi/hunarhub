@@ -1,0 +1,28 @@
+# --- HunarHub root .gitignore ---
+
+# Dependencies (client & server)
+node_modules/
+**/node_modules/
+
+# Environment / secrets — never commit real credentials
+.env
+**/.env
+!**/.env.example
+
+# Build output
+dist/
+**/dist/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local archive / scratch cruft that is not part of the application
+*.zip
+New folder/
+New folder (2)/
+*.phase0bak
